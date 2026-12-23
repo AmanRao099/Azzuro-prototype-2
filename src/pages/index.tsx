@@ -64,7 +64,7 @@ export default function Page({ clientScript }: InferGetStaticPropsType<typeof ge
             <Photo name="pods-tall" wide="pods-wide" alt="Pod room with curtained beds and white linen" sizes="100vw" first />
             <div className="hero-copy">
               <h1>Your own pod in the heart of Sydney.</h1>
-              <p>Four hotels. Pod beds from ${site.fromPrice} a night, and private rooms too.</p>
+              <p>Four hotels, rated {site.rating} on Google. Pod beds from ${site.fromPrice} a night.</p>
             </div>
           </div>
 
@@ -102,6 +102,7 @@ export default function Page({ clientScript }: InferGetStaticPropsType<typeof ge
             <button className="button" type="submit" data-go>
               See locations
             </button>
+            <p>All prices include GST. Dinner is included at our three pod hotels.</p>
           </form>
         </section>
 
@@ -189,7 +190,7 @@ export default function Page({ clientScript }: InferGetStaticPropsType<typeof ge
           </div>
           <div className="panel">
             <h2>Dinner, every night</h2>
-            <p>Included with every stay at Darling Harbour, Central Sydney and Potts Point.</p>
+            <p>Included with every stay at Darling Harbour, Central Sydney and Potts Point. Just tell reception by 4pm.</p>
             <p className="review">&ldquo;Their chef makes great pasta!&rdquo; Nicole DelaPunta, Google review, Darling Harbour</p>
           </div>
         </section>
